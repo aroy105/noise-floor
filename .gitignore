@@ -29,7 +29,6 @@ dist/
 build/
 .venv/
 venv/
-.python-version
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
